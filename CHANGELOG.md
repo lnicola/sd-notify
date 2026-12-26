@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.5.1] - 2026-12-26
+
+### Fixed
+
+ - fixed an overflow in `monotonic_usec_now` on systems with 32-bit `time_t`
+
 ## [0.5.0] - 2025-01-18
 
 ### Changed
@@ -8,7 +14,7 @@
  - (breaking) `watchdog_enabled` now returns `Option<Duration>`
  - the MSRV is now defined as 1.82
 
- ### Fixed
+### Fixed
 
  - fixed `booted` to return `Ok(false)` when not running under systemd
  - fixed `watchdog_enabled` to handle missing `WATCHDOG_PID`
