@@ -529,7 +529,7 @@ fn monotonic_time_usec() -> io::Result<i128> {
     // nanoseconds / 1_000 -> microseconds.
     let lower_msec = (timespec.tv_nsec / 1_000) as i128;
     // seconds * 1_000_000 -> microseconds
-    let upper_msec = (timespec.tv_sec * 1_000_000) as i128;
+    let upper_msec = timespec.tv_sec as i128 * 1_000_000;
     Ok(upper_msec + lower_msec)
 }
 
