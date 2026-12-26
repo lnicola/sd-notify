@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.6] - 2026-12-26
+
+### Fixed
+
+ - fixed an overflow in `monotonic_usec_now` on systems with 32-bit `time_t`
+
 ## [0.4.5] - 2025-01-18
 
 ### Fixed
