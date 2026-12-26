@@ -19,6 +19,12 @@
  - fixed `booted` to return `Ok(false)` when not running under systemd
  - fixed `watchdog_enabled` to handle missing `WATCHDOG_PID`
 
+## [0.4.6] - 2026-12-26
+
+### Fixed
+
+ - fixed an overflow in `monotonic_usec_now` on systems with 32-bit `time_t`
+
 ## [0.4.5] - 2025-01-18
 
 ### Fixed
